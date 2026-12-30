@@ -1,0 +1,23 @@
+.group {
+  display: flex;
+  gap: 4px;
+  padding: 4px;
+  border-radius: 999px;
+  background: var(--deep);
+}
+
+.option {
+  flex: 1;
+  min-height: 44px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--on-pool);
+  cursor: pointer;
+}
+
+.option[aria-pressed='true'] {
+  background: #ffffff;
+  color: var(--on-action);
+  font-weight: 500;
+}

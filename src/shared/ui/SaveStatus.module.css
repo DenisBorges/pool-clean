@@ -1,0 +1,9 @@
+.status {
+  color: var(--soft);
+  font-size: 14px;
+}
+
+.error {
+  color: var(--bad);
+  font-weight: 500;
+}

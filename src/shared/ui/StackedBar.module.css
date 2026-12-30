@@ -1,0 +1,17 @@
+.bar {
+  display: flex;
+  gap: 2px;
+  height: 16px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: rgb(255 255 255 / 15%);
+}
+
+.thin {
+  height: 6px;
+}
+
+.bar > span {
+  flex-basis: 0;
+  min-width: 3px;
+}

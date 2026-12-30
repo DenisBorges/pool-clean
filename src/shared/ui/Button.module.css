@@ -1,0 +1,31 @@
+.button {
+  min-height: 44px;
+  padding: 8px 16px;
+  border: 2px solid transparent;
+  border-radius: var(--radius-field);
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.primary {
+  background: var(--action);
+  color: var(--on-action);
+}
+
+.secondary {
+  border-color: var(--line);
+  background: transparent;
+  color: var(--link);
+}
+
+.danger {
+  border-color: var(--line);
+  background: transparent;
+  color: var(--bad);
+}
+
+.onPool {
+  border-color: rgb(255 255 255 / 60%);
+  background: transparent;
+  color: var(--on-pool);
+}
